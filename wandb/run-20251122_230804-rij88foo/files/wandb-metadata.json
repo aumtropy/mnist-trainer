@@ -1,0 +1,42 @@
+{
+  "os": "macOS-15.6-arm64-arm-64bit-Mach-O",
+  "python": "CPython 3.14.0",
+  "startedAt": "2025-11-23T07:08:04.409065Z",
+  "args": [
+    "--project",
+    "mnist-trainer",
+    "--run_name",
+    "baseline"
+  ],
+  "program": "/Users/ashwin/mnist-trainer/src/train_mnist_wandb.py",
+  "codePath": "src/train_mnist_wandb.py",
+  "codePathLocal": "src/train_mnist_wandb.py",
+  "git": {
+    "remote": "https://github.com/aumtropy/mnist-trainer"
+  },
+  "email": "deepechowave@gmail.com",
+  "root": "/Users/ashwin/mnist-trainer",
+  "host": "AP.local",
+  "executable": "/Users/ashwin/mnist-trainer/.venv/bin/python3",
+  "cpu_count": 8,
+  "cpu_count_logical": 8,
+  "disk": {
+    "/": {
+      "total": "245107195904",
+      "used": "203664392192"
+    }
+  },
+  "memory": {
+    "total": "8589934592"
+  },
+  "apple": {
+    "name": "Apple M2",
+    "ecpuCores": 4,
+    "pcpuCores": 4,
+    "gpuCores": 10,
+    "memoryGb": 8,
+    "swapTotalBytes": "11811160064",
+    "ramTotalBytes": "8589934592"
+  },
+  "writerId": "kcm1l47rqz7r5hdwe3qtnp0b7wxu84dq"
+}

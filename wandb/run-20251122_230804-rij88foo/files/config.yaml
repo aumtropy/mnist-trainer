@@ -1,0 +1,74 @@
+_wandb:
+    value:
+        cli_version: 0.23.0
+        e:
+            kcm1l47rqz7r5hdwe3qtnp0b7wxu84dq:
+                apple:
+                    ecpuCores: 4
+                    gpuCores: 10
+                    memoryGb: 8
+                    name: Apple M2
+                    pcpuCores: 4
+                    ramTotalBytes: "8589934592"
+                    swapTotalBytes: "11811160064"
+                args:
+                    - --project
+                    - mnist-trainer
+                    - --run_name
+                    - baseline
+                codePath: src/train_mnist_wandb.py
+                codePathLocal: src/train_mnist_wandb.py
+                cpu_count: 8
+                cpu_count_logical: 8
+                disk:
+                    /:
+                        total: "245107195904"
+                        used: "203664392192"
+                email: deepechowave@gmail.com
+                executable: /Users/ashwin/mnist-trainer/.venv/bin/python3
+                git:
+                    remote: https://github.com/aumtropy/mnist-trainer
+                host: AP.local
+                memory:
+                    total: "8589934592"
+                os: macOS-15.6-arm64-arm-64bit-Mach-O
+                program: /Users/ashwin/mnist-trainer/src/train_mnist_wandb.py
+                python: CPython 3.14.0
+                root: /Users/ashwin/mnist-trainer
+                startedAt: "2025-11-23T07:08:04.409065Z"
+                writerId: kcm1l47rqz7r5hdwe3qtnp0b7wxu84dq
+        m: []
+        python_version: 3.14.0
+        t:
+            "1":
+                - 1
+                - 41
+            "2":
+                - 1
+                - 41
+            "3":
+                - 1
+                - 13
+                - 16
+                - 61
+                - 62
+            "4": 3.14.0
+            "5": 0.23.0
+            "12": 0.23.0
+            "13": darwin-arm64
+batch_size:
+    value: 64
+device:
+    value: cpu
+epochs:
+    value: 5
+hidden:
+    value: 128
+lr:
+    value: 0.001
+project:
+    value: mnist-trainer
+run_name:
+    value: baseline
+seed:
+    value: 1337
